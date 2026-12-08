@@ -1,0 +1,62 @@
+{
+  "name": "synx-schema",
+  "version": "0.1.0",
+  "description": "Define data shapes once in SYNX, generate TypeScript, JSON Schema, Pydantic, and Rust serde — plus runtime validation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "synx-schema": "./bin/synx-schema.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "synx",
+    "schema",
+    "validation",
+    "typescript-types",
+    "json-schema",
+    "pydantic",
+    "rust-serde",
+    "codegen",
+    "type-generator"
+  ],
+  "author": "APERTURESyndicate <support@aperturesyndicate.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@aperturesyndicate/synx-format": "^3.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaiserrberg/synx-schema.git"
+  },
+  "homepage": "https://github.com/kaiserrberg/synx-schema#readme",
+  "bugs": {
+    "url": "https://github.com/kaiserrberg/synx-schema/issues"
+  }
+}

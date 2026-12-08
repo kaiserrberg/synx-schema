@@ -1,0 +1,8 @@
+{
+  "id": -1,
+  "name": "",
+  "email": "not-an-email",
+  "age": 200,
+  "role": "superuser",
+  "extra": "should not be here"
+}

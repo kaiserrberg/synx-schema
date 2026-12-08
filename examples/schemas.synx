@@ -1,0 +1,57 @@
+!active
+
+# schemas.synx — synx-schema example
+#
+# Each top-level key is a model. Each nested key is a field. Field bodies
+# describe shape and constraints (`type`, `required`, `min`, `max`, etc.).
+
+User
+  description A registered user.
+
+  id
+    type int
+    required true
+    min 1
+  name
+    type string
+    required true
+    minLength 1
+    maxLength 100
+  email
+    type string
+    required true
+    pattern ^[^@]+@[^@]+\.[^@]+$
+  age
+    type int
+    min 0
+    max 150
+  role
+    type enum
+    values [admin, user, guest]
+    description Role determines what the user can see.
+  posts
+    type array
+    of Post
+
+Post
+  description A post written by a user.
+
+  id
+    type int
+    required true
+  title
+    type string
+    required true
+    maxLength 200
+  body
+    type string
+    required true
+  authorId
+    type ref
+    of User
+    required true
+  tags
+    type array
+    of string
+  published
+    type bool
